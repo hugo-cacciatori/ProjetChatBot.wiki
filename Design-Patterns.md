@@ -8,7 +8,7 @@
 
 ### Singleton 
 
-QueueService
+QueueService AuthGuard
 
 ### Retry
 
