@@ -8,7 +8,17 @@
 
 ### Singleton 
 
+QueueService
+
 ### Retry
 
 ### Builder
+User builder
+GeneratedRequest builder
+### Event Loop
 
+QueueProcessorService.runLoop()
+
+### Breaker 
+
+queueProccessorService. OnModuleDestroy
