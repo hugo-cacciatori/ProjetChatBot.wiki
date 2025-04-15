@@ -44,7 +44,3 @@ QueueProcessorService.runLoop()
 ### Breaker 
 
 queueProccessorService. OnModuleDestroy
-
-### Facade
-
-DTO
