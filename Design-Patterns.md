@@ -20,10 +20,17 @@ QueueService AuthGuard CustomLogger
 
 ### Dependency Injection
 
+NestJs
+
+### Decorator
+
+NestJs
+
 ### Retry
 
 ### Builder
 GeneratedRequest builder
+
 ### Event Loop
 
 QueueProcessorService.runLoop()
