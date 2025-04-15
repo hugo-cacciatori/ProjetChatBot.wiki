@@ -1,6 +1,14 @@
 # Les différents design patterns utilisés et leurs justification
 
-## Frontend 
+## Frontend
+
+### Observer
+
+React Query
+
+### MVU
+
+React Query
 
 ## Backend 
 
