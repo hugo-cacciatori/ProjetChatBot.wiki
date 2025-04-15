@@ -8,7 +8,7 @@ React Query
 
 ### MVU
 
-React Query
+React
 
 ## Backend 
 
