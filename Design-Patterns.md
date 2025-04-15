@@ -8,7 +8,7 @@
 
 ### Singleton 
 
-QueueService AuthGuard
+QueueService AuthGuard CustomLogger
 
 ### Dependency Injection
 
