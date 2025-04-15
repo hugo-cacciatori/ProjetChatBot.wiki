@@ -13,7 +13,6 @@ QueueService AuthGuard
 ### Retry
 
 ### Builder
-User builder
 GeneratedRequest builder
 ### Event Loop
 
